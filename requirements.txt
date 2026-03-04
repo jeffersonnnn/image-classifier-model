@@ -1,0 +1,5 @@
+# Dependencies for image-classifier-model
+numpy
+pandas
+torch
+torchvision
